@@ -79,7 +79,7 @@ wb.close()
 
 print("词级:", len(kw_level), "| ASIN 级:", len(asin_level), "| 跳过:", dict(issues))
 
-conn = pymysql.connect(host="172.16.11.27", user="root", password = os.environ.get("PASSWORD", ""),
+conn = pymysql.connect(host="127.0.0.1", user="root", password = os.environ.get("PASSWORD", ""),
                        database="amazonAdvt", charset="utf8mb4", autocommit=False)
 cur = conn.cursor()
 

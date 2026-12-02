@@ -81,7 +81,7 @@ wb.close()
 
 print("解析行:", len(rows), "| 跳过:", dict(issues))
 
-conn = pymysql.connect(host="172.16.11.27", user="root", password = os.environ.get("PASSWORD", ""),
+conn = pymysql.connect(host="127.0.0.1", user="root", password = os.environ.get("PASSWORD", ""),
                        database="amazonAdvt", charset="utf8mb4", autocommit=False)
 cur = conn.cursor()
 cur.execute("INSERT INTO etl_batch (batch_type, source_file, started_at, status, operator, note) "
