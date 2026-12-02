@@ -1,0 +1,12 @@
+.env
+.env.*
+*.token
+*.pem
+*.key
+secrets/
+data/
+outputs/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
